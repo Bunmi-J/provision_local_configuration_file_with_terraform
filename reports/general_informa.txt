@@ -1,0 +1,1 @@
+This contains general information about local commit configuration file.
