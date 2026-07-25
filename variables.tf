@@ -3,17 +3,7 @@ variable "environment" {
     default = "dev"
 }
 
-/*
-variable "filename_meta" {
-    type = list(string)
-    description = "This is for provisioning config files"
-    default = [
-        "app.conf",
-        "database.conf"
-        
-    ]
-}
-*/
+
 
 
 variable "app_name" {
@@ -25,11 +15,11 @@ variable "db_name" {
 }
 
 variable "db_user" {
-  default = "admin"
+  default = "****8"
 }
 
 variable "db_password" {
-  default   = "Commit2026"
+  default   = "********"
   sensitive = true
 }
 

@@ -1,4 +1,4 @@
-    DEPLOYMENT_TITLE=Commit DB Report
-    DEPLOYMENT_DATE=23rd July 2026
-    DEPLOYMENT_AUTHOR=Engineer Bunmi
-    DEPLOYMENT_TEAM = Commit or Bounce
+    DEPLOYMENT_TITLE=commit_progress_report 2026
+    DEPLOYMENT_DATE= 27th July, 2026
+    DEPLOYMENT_AUTHOR=Engineer CM
+    DEPLOYMENT_TEAM = data_collection

@@ -1,5 +1,8 @@
 resource "local_file" "commitDB_report" {
-    depends_on = [terraform_data.directories]
+
+    depends_on = [
+        terraform_data.directories]
+    
     filename = "${path.module}/reports/deployment_report.txt"
     content = <<EOF
     DEPLOYMENT_TITLE=${var.deploy_title}
