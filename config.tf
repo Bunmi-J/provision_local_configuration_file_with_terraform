@@ -20,7 +20,7 @@ resource "local_file" "app_config" {
     
     lifecycle {
       ignore_changes = [content]
-      prevent_destroy = true
+    prevent_destroy = true
     }
 }
 
