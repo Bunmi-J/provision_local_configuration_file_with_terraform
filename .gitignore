@@ -1,0 +1,12 @@
+# Terraform
+.terraform/
+terraform.tfstate
+terraform.tfstate.backup
+
+# Python
+venv/
+
+# Local config output
+config/
+secrets/
+reports/
